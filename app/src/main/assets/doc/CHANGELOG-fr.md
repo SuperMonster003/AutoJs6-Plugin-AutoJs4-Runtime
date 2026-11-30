@@ -4,6 +4,12 @@
 
 ******
 
+# v1.1.3
+
+###### 2026/12/01
+
+* `Correction` Lorsque l'apparence du plugin diffère de celle du système (par exemple un système clair et le plugin qui suit un AutoJs6 sombre), un démarrage à froid affichait d'abord le mode et la langue du système, puis basculait vers ceux du plugin. Le plugin retient désormais la dernière langue, le dernier mode et la dernière couleur de thème d'AutoJs6, si bien que le premier écran d'un démarrage à froid les utilise déjà (l'écran de démarrage suit toujours le système)
+
 # v1.1.2
 
 ###### 2026/11/27

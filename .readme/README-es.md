@@ -134,6 +134,12 @@ Tamaño de página de 16 KB: las bibliotecas nativas de arm64-v8a y x86_64 (Open
 
 ******
 
+#### v1.1.3
+
+_2026/12/01_
+
+- `Corrección` Cuando la apariencia del plugin no coincidía con la del sistema (por ejemplo, un sistema claro con el plugin siguiendo un AutoJs6 oscuro), un arranque en frío mostraba primero el modo y el idioma del sistema y luego saltaba a los del plugin. Ahora el plugin recuerda el último idioma, modo y color de tema de AutoJs6, así que la primera pantalla de un arranque en frío ya los usa (la pantalla de inicio sigue al sistema)
+
 #### v1.1.2
 
 _2026/11/27_
@@ -149,14 +155,6 @@ _2026/11/20_
 - `Dependencia` Se añadió Jetpack Compose BOM 2026.09.00 (página Historial de versiones)
 - `Dependencia` Se actualizaron AndroidX Core a 1.16.0 y AndroidX Lifecycle a 2.9.4 (los requiere Jetpack Compose; AppCompat sigue en la versión 1.0.2 de AutoJs4)
 - `Dependencia` Se actualizaron los plugins de compilación compartidos versión 1.9.0 -> 1.9.7
-
-#### v1.1.0
-
-_2026/11/08_
-
-- `Corrección` El icono de la aplicación era difícil de distinguir sobre fondos oscuros en algunos lanzadores y listas de aplicaciones del sistema
-- `Mejora` En el menú de archivos de AutoJs6 6.8.1 y posteriores, "Ejecutar con AutoJs4" y "Ejecutar con AutoJs4 y comparar" los proporciona ahora el complemento, dentro del menú de primer nivel "AutoJs4" (sin cambios en versiones anteriores de AutoJs6)
-- `Mejora` Las páginas de ajustes e historial de versiones siguen el idioma, modo oscuro y color del tema de AutoJs6, y usan la apariencia del sistema si los ajustes del anfitrión no están disponibles
 
 ##### Más historial de versiones
 

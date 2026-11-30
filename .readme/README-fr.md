@@ -134,6 +134,12 @@ Pages de 16 KB : les bibliothèques natives arm64-v8a et x86_64 (OpenCV 3.4.3 re
 
 ******
 
+#### v1.1.3
+
+_2026/12/01_
+
+- `Correction` Lorsque l'apparence du plugin diffère de celle du système (par exemple un système clair et le plugin qui suit un AutoJs6 sombre), un démarrage à froid affichait d'abord le mode et la langue du système, puis basculait vers ceux du plugin. Le plugin retient désormais la dernière langue, le dernier mode et la dernière couleur de thème d'AutoJs6, si bien que le premier écran d'un démarrage à froid les utilise déjà (l'écran de démarrage suit toujours le système)
+
 #### v1.1.2
 
 _2026/11/27_
@@ -149,14 +155,6 @@ _2026/11/20_
 - `Dépendance` Ajout de Jetpack Compose BOM 2026.09.00 (page Historique des versions)
 - `Dépendance` Mise à niveau d'AndroidX Core vers 1.16.0 et d'AndroidX Lifecycle vers 2.9.4 (requis par Jetpack Compose; AppCompat reste à la version 1.0.2 d'AutoJs4)
 - `Dépendance` Mise à niveau des plugins de compilation partagés version 1.9.0 -> 1.9.7
-
-#### v1.1.0
-
-_2026/11/08_
-
-- `Correction` Icône de l'application difficile à distinguer sur les fonds sombres de certains lanceurs et listes d'applications système
-- `Amélioration` Dans le menu de fichier d'AutoJs6 6.8.1 et versions ultérieures, "Exécuter avec AutoJs4" et "Exécuter avec AutoJs4 et comparer" sont désormais fournis par le plugin, dans le menu de premier niveau "AutoJs4" (inchangé dans les versions antérieures d'AutoJs6)
-- `Amélioration` Les pages de paramètres et d'historique des versions suivent la langue, le mode sombre et la couleur du thème AutoJs6, avec repli sur l'apparence du système si les paramètres de l'hôte sont indisponibles
 
 ##### Historique supplémentaire
 

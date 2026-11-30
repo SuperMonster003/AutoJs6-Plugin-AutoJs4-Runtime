@@ -37,7 +37,7 @@ internal class HostAppearanceSession(private val activity: Activity) {
             activity.runOnUiThread {
                 if (current != generation || activity.isFinishing || activity.isDestroyed) return@runOnUiThread
                 // A missing/disabled host clears the previous snapshot instead of retaining it forever.
-                HostAppearance.cached = host
+                HostAppearance.accept(app, host)
                 if (!interacted && appearance != HostAppearance.resolve(systemContext, host)) activity.recreate()
             }
         }

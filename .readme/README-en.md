@@ -134,6 +134,12 @@ max log chunk: 64 KiB
 
 ******
 
+#### v1.1.3
+
+_2026/12/01_
+
+- `Fix` When the plugin appearance differs from the system (for example a light system with the plugin following a dark AutoJs6), a cold start first showed the system's night mode and language and then jumped to the plugin's. The plugin now remembers the last AutoJs6 language, night mode and theme color, so the first screen of a cold start already uses them (the splash screen still follows the system)
+
 #### v1.1.2
 
 _2026/11/27_
@@ -149,14 +155,6 @@ _2026/11/20_
 - `Dependency` Added Jetpack Compose BOM 2026.09.00 (release history page)
 - `Dependency` Upgraded AndroidX Core to 1.16.0 and AndroidX Lifecycle to 2.9.4 (needed by Jetpack Compose; AppCompat stays at AutoJs4's 1.0.2)
 - `Dependency` Upgraded shared build plugins version 1.9.0 -> 1.9.7
-
-#### v1.1.0
-
-_2026/11/08_
-
-- `Fix` The application icon was difficult to distinguish on dark backgrounds in some launchers and system app lists
-- `Improvement` In the file menu of AutoJs6 6.8.1 and later, "Run with AutoJs4" and "Run with AutoJs4 and compare" are now provided by the plugin, under the top-level menu "AutoJs4" (unchanged in older AutoJs6 versions)
-- `Improvement` Settings and release history pages follow the language, dark mode and theme color of AutoJs6, falling back to the system appearance when host settings are unavailable
 
 ##### For more release history
 
