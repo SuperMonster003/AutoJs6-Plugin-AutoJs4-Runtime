@@ -27,7 +27,7 @@
     "プラグインセンターからプラグイン設定を開き, スクリプトに必要なストレージへのアクセス, 他のアプリの上に表示, ユーザー補助サービスを許可します. これらの権限はプラグイン自身のもので, AutoJs6 の権限とは独立しています.",
     "AutoJs6 のファイルマネージャーで `.js` ファイル, `.auto` ファイル, またはプロジェクトフォルダーのメニューを開き, `AutoJs4 で実行` (AutoJs6 6.8.1 以降は最上位メニュー `AutoJs4` の中) を選びます. タスクは AutoJs6 のタスクリストに表示され, そこで停止できます."
   ],
-  "p_usage_note": "プラグインは AutoJs4 を変更しません. 同じ Rhino {{ rhino_version }}, armeabi-v7a では AutoJs4 オリジナルの OpenCV {{ opencv_version }} ライブラリ, 64 ビット端末では同じ OpenCV リリースを再ビルドしたライブラリ, `targetSdk {{ android_target_sdk }}`, 同じエンジンモジュールです. したがって両エンジンの間で観察される差は AutoJs4 と AutoJs6 の差であり, AutoJs6 の issue トラッカーに報告できます.",
+  "p_usage_note": "プラグインは AutoJs4 を変更しません. 同じ Rhino {{ rhino_version }}, armeabi-v7a では AutoJs4 オリジナルの OpenCV {{ opencv_version }} ライブラリ, 64 ビット端末では同じ OpenCV リリースを再ビルドしたライブラリ, `targetSdk {{ android_target_sdk }}`, 同じエンジンモジュールです. したがって両エンジンの間で観察される差は AutoJs4 と AutoJs6 の差です.",
   "p_quick_start_intro": "このファイルを AutoJs6 のワークスペースに保存し, `AutoJs4 で実行` から実行します",
   "p_quick_start_result": "AutoJs6 のコンソールに `[AutoJs4]` 接頭辞付きの行が出力され, 最初の行にスクリプトを実行したプラグインのパッケージ名が表示されます. これで AutoJs4 エンジンが実行したことを確認できます.",
   "compatibility_points": [
@@ -91,7 +91,7 @@
     },
     {
       "q": "2 つのエンジンで結果が異なる場合",
-      "a": "このプラグインは未改変の AutoJs4 エンジンを使い, Rhino と OpenCV のバージョンも AutoJs4 と同じなので, 結果の違いは AutoJs4 と AutoJs6 の違いです. スクリプトの移行に影響する場合は [AutoJs6 の issue トラッカー]({{ autojs6_url }}/issues) に報告できます."
+      "a": "このプラグインは未改変の AutoJs4 エンジンを使い, Rhino と OpenCV のバージョンも AutoJs4 と同じなので, 結果の違いは AutoJs4 と AutoJs6 の違いです."
     },
     {
       "q": "長時間実行するスクリプトがシステムに中断される場合",

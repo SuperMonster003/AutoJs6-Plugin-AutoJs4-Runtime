@@ -43,7 +43,7 @@ toast("Hello from AutoJs4");
 
 **2 つのエンジンで結果が異なる場合**
 
-このプラグインは未改変の AutoJs4 エンジンを使い, Rhino と OpenCV のバージョンも AutoJs4 と同じなので, 結果の違いは AutoJs4 と AutoJs6 の違いです. スクリプトの移行に影響する場合は [AutoJs6 の issue トラッカー](https://github.com/SuperMonster003/AutoJs6/issues) に報告できます.
+このプラグインは未改変の AutoJs4 エンジンを使い, Rhino と OpenCV のバージョンも AutoJs4 と同じなので, 結果の違いは AutoJs4 と AutoJs6 の違いです.
 
 **長時間実行するスクリプトがシステムに中断される場合**
 

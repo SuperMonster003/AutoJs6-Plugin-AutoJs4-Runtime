@@ -43,7 +43,7 @@ toast("Hello from AutoJs4");
 
 **두 엔진의 결과가 다른 경우**
 
-이 플러그인은 수정되지 않은 AutoJs4 엔진을 사용하며 Rhino와 OpenCV 버전도 AutoJs4와 같으므로, 결과의 차이는 AutoJs4와 AutoJs6 사이의 차이입니다. 스크립트 이전에 영향을 준다면 [AutoJs6 issue 트래커](https://github.com/SuperMonster003/AutoJs6/issues)에 알려 주세요.
+이 플러그인은 수정되지 않은 AutoJs4 엔진을 사용하며 Rhino와 OpenCV 버전도 AutoJs4와 같으므로, 결과의 차이는 AutoJs4와 AutoJs6 사이의 차이입니다.
 
 **오래 실행되는 스크립트가 시스템에 의해 중단되는 경우**
 

@@ -56,7 +56,7 @@ AutoJs4 Runtime integra el motor de [AutoJs4](https://github.com/SuperMonster003
 4. Abre los ajustes del complemento desde el centro de complementos y concede el acceso al almacenamiento, la superposición sobre otras aplicaciones y el servicio de accesibilidad según lo necesiten los scripts; estos permisos pertenecen al complemento, no a AutoJs6.
 5. En el gestor de archivos de AutoJs6 abre el menú de un archivo `.js`, un archivo `.auto` o una carpeta de proyecto y elige `Ejecutar con AutoJs4` (desde AutoJs6 6.8.1, dentro del menú de primer nivel `AutoJs4`). La tarea aparece en la lista de tareas de AutoJs6 y puede detenerse allí.
 
-> El complemento no modifica AutoJs4: el mismo Rhino 1.7.7.2, la biblioteca OpenCV 3.4.3 original de AutoJs4 en armeabi-v7a y la misma versión de OpenCV recompilada para dispositivos de 64 bits, `targetSdk 28` y los mismos módulos del motor. Por tanto, las diferencias observadas entre ambos motores son diferencias entre AutoJs4 y AutoJs6 y pueden notificarse en el seguimiento de issues de AutoJs6.
+> El complemento no modifica AutoJs4: el mismo Rhino 1.7.7.2, la biblioteca OpenCV 3.4.3 original de AutoJs4 en armeabi-v7a y la misma versión de OpenCV recompilada para dispositivos de 64 bits, `targetSdk 28` y los mismos módulos del motor. Por tanto, las diferencias observadas entre ambos motores son diferencias entre AutoJs4 y AutoJs6.
 
 ******
 

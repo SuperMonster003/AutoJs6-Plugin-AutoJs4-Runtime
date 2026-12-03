@@ -56,7 +56,7 @@ AutoJs4 Runtime embarque le moteur d'[AutoJs4](https://github.com/SuperMonster00
 4. Ouvrez les paramètres du plugin depuis le centre de plugins et accordez l'accès au stockage, la superposition aux autres applications et le service d'accessibilité selon les besoins des scripts ; ces permissions appartiennent au plugin, pas à AutoJs6.
 5. Dans le gestionnaire de fichiers d'AutoJs6, ouvrez le menu d'un fichier `.js`, d'un fichier `.auto` ou d'un dossier de projet et choisissez `Exécuter avec AutoJs4` (depuis AutoJs6 6.8.1, dans le menu de premier niveau `AutoJs4`). La tâche apparaît dans la liste des tâches d'AutoJs6 et peut y être arrêtée.
 
-> Le plugin ne modifie pas AutoJs4 : même Rhino 1.7.7.2, bibliothèque OpenCV 3.4.3 d'origine d'AutoJs4 sur armeabi-v7a et même version d'OpenCV recompilée pour les appareils 64 bits, `targetSdk 28` et mêmes modules de moteur. Les différences observées entre les deux moteurs sont donc des différences entre AutoJs4 et AutoJs6 et peuvent être signalées dans le suivi des issues d'AutoJs6.
+> Le plugin ne modifie pas AutoJs4 : même Rhino 1.7.7.2, bibliothèque OpenCV 3.4.3 d'origine d'AutoJs4 sur armeabi-v7a et même version d'OpenCV recompilée pour les appareils 64 bits, `targetSdk 28` et mêmes modules de moteur. Les différences observées entre les deux moteurs sont donc des différences entre AutoJs4 et AutoJs6.
 
 ******
 

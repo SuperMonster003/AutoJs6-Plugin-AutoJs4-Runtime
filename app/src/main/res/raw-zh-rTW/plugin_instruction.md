@@ -43,7 +43,7 @@ toast("Hello from AutoJs4");
 
 **兩個引擎結果不同的含義**
 
-本外掛使用未經修改的 AutoJs4 引擎, Rhino 與 OpenCV 的版本也與 AutoJs4 相同, 所以結果的差異就是 AutoJs4 與 AutoJs6 之間的差異. 如果差異影響指令碼移轉, 可以回報到 [AutoJs6 的 issue 追蹤器](https://github.com/SuperMonster003/AutoJs6/issues).
+本外掛使用未經修改的 AutoJs4 引擎, Rhino 與 OpenCV 的版本也與 AutoJs4 相同, 所以結果的差異就是 AutoJs4 與 AutoJs6 之間的差異.
 
 **長時間執行的指令碼被系統中斷時的處理**
 

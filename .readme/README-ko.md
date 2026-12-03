@@ -56,7 +56,7 @@ AutoJs4 Runtime은 AutoJs6의 동작 기준인 Auto.js 4.1.1 Alpha2 복제본 [A
 4. 플러그인 센터에서 플러그인 설정을 열고 스크립트에 필요한 저장공간 접근, 다른 앱 위에 표시, 접근성 서비스를 허용합니다. 이 권한은 AutoJs6가 아닌 플러그인 자체의 권한입니다.
 5. AutoJs6 파일 관리자에서 `.js` 파일, `.auto` 파일 또는 프로젝트 폴더의 메뉴를 열고 `AutoJs4로 실행`을 선택합니다 (AutoJs6 6.8.1 부터는 최상위 메뉴 `AutoJs4` 안에 있음). 작업은 AutoJs6 작업 목록에 나타나며 거기서 중지할 수 있습니다.
 
-> 플러그인은 AutoJs4를 변경하지 않습니다. 같은 Rhino 1.7.7.2, armeabi-v7a에서는 AutoJs4 원본 OpenCV 3.4.3 라이브러리, 64비트 기기에서는 같은 OpenCV 릴리스를 다시 빌드한 라이브러리, `targetSdk 28`, 같은 엔진 모듈입니다. 따라서 두 엔진 사이에서 관찰되는 차이는 AutoJs4와 AutoJs6의 차이이며 AutoJs6 issue 트래커에 보고할 수 있습니다.
+> 플러그인은 AutoJs4를 변경하지 않습니다. 같은 Rhino 1.7.7.2, armeabi-v7a에서는 AutoJs4 원본 OpenCV 3.4.3 라이브러리, 64비트 기기에서는 같은 OpenCV 릴리스를 다시 빌드한 라이브러리, `targetSdk 28`, 같은 엔진 모듈입니다. 따라서 두 엔진 사이에서 관찰되는 차이는 AutoJs4와 AutoJs6의 차이입니다.
 
 ******
 

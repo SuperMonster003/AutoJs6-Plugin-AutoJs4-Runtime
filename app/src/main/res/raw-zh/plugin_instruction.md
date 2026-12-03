@@ -43,7 +43,7 @@ toast("Hello from AutoJs4");
 
 **两个引擎结果不同的含义**
 
-本插件使用未经修改的 AutoJs4 引擎, Rhino 与 OpenCV 的版本也与 AutoJs4 相同, 所以结果的差异就是 AutoJs4 与 AutoJs6 之间的差异. 如果差异影响脚本迁移, 可以反馈到 [AutoJs6 的 issue 跟踪器](https://github.com/SuperMonster003/AutoJs6/issues).
+本插件使用未经修改的 AutoJs4 引擎, Rhino 与 OpenCV 的版本也与 AutoJs4 相同, 所以结果的差异就是 AutoJs4 与 AutoJs6 之间的差异.
 
 **长时间运行的脚本被系统中断时的处理**
 

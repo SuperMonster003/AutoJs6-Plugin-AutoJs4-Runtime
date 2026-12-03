@@ -27,7 +27,7 @@
     "Open the plugin settings from the plugin center and grant storage access, display over other apps and the accessibility service as the scripts need them; these permissions belong to the plugin, not to AutoJs6.",
     "In the AutoJs6 file manager, open the menu of a `.js` file, a `.auto` file or a project folder and choose `Run with AutoJs4` (under the top-level menu `AutoJs4` since AutoJs6 6.8.1). The task appears in the AutoJs6 task list and can be stopped there."
   ],
-  "p_usage_note": "The plugin keeps AutoJs4 unchanged: the same Rhino {{ rhino_version }}, AutoJs4's original OpenCV {{ opencv_version }} library on armeabi-v7a and the same OpenCV release rebuilt for 64-bit devices, `targetSdk {{ android_target_sdk }}` and the same engine modules. Differences you observe between the two engines are therefore differences between AutoJs4 and AutoJs6, and can be reported to the AutoJs6 issue tracker.",
+  "p_usage_note": "The plugin keeps AutoJs4 unchanged: the same Rhino {{ rhino_version }}, AutoJs4's original OpenCV {{ opencv_version }} library on armeabi-v7a and the same OpenCV release rebuilt for 64-bit devices, `targetSdk {{ android_target_sdk }}` and the same engine modules. Differences you observe between the two engines are therefore differences between AutoJs4 and AutoJs6.",
   "p_quick_start_intro": "Save this file in the AutoJs6 workspace and run it through `Run with AutoJs4`",
   "p_quick_start_result": "The AutoJs6 console prints the lines prefixed with `[AutoJs4]`; the first line shows the plugin package name that executed the script, which proves the AutoJs4 engine ran it.",
   "compatibility_points": [
@@ -91,7 +91,7 @@
     },
     {
       "q": "When the two engines give different results",
-      "a": "This plugin uses the unmodified AutoJs4 engine with the same Rhino and OpenCV versions as AutoJs4, so a difference in results is a difference between AutoJs4 and AutoJs6. If it gets in the way of migrating your scripts, you can report it on the [AutoJs6 issue tracker]({{ autojs6_url }}/issues)."
+      "a": "This plugin uses the unmodified AutoJs4 engine with the same Rhino and OpenCV versions as AutoJs4, so a difference in results is a difference between AutoJs4 and AutoJs6."
     },
     {
       "q": "When the system stops long-running scripts",

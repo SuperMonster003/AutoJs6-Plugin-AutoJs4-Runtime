@@ -56,7 +56,7 @@ AutoJs4 Runtime 內嵌了 [AutoJs4](https://github.com/SuperMonster003/AutoJs4) 
 4. 從插件中心打開插件設定, 按腳本需要授予儲存權限, 懸浮視窗與無障礙服務; 這些權限屬於插件自身, 與 AutoJs6 的權限相互獨立.
 5. 在 AutoJs6 檔案管理器中打開 `.js` 檔案, `.auto` 檔案或專案資料夾的選單, 選擇 `使用 AutoJs4 執行` (AutoJs6 6.8.1 起位於一級選單 `AutoJs4` 中). 任務會出現在 AutoJs6 的任務列表中並可在那裏停止.
 
-> 插件不修改 AutoJs4: 相同的 Rhino 1.7.7.2, armeabi-v7a 使用 AutoJs4 原版 OpenCV 3.4.3 庫, 64 位裝置使用同一 OpenCV 版本的重編庫, `targetSdk 28` 與相同的引擎模組. 因此兩個引擎之間觀察到的差異就是 AutoJs4 與 AutoJs6 的差異, 可回饋到 AutoJs6 的 issue 追蹤器.
+> 插件不修改 AutoJs4: 相同的 Rhino 1.7.7.2, armeabi-v7a 使用 AutoJs4 原版 OpenCV 3.4.3 庫, 64 位裝置使用同一 OpenCV 版本的重編庫, `targetSdk 28` 與相同的引擎模組. 因此兩個引擎之間觀察到的差異就是 AutoJs4 與 AutoJs6 的差異.
 
 ******
 

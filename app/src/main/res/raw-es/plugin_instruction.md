@@ -43,7 +43,7 @@ Los permisos de este plugin son independientes de los de AutoJs6. Abra los ajust
 
 **Cuando los dos motores dan resultados distintos**
 
-Este plugin usa el motor de AutoJs4 sin modificar, con las mismas versiones de Rhino y OpenCV que AutoJs4, así que una diferencia en los resultados es una diferencia entre AutoJs4 y AutoJs6. Si afecta a la migración de sus scripts, puede comunicarla en el [gestor de issues de AutoJs6](https://github.com/SuperMonster003/AutoJs6/issues).
+Este plugin usa el motor de AutoJs4 sin modificar, con las mismas versiones de Rhino y OpenCV que AutoJs4, así que una diferencia en los resultados es una diferencia entre AutoJs4 y AutoJs6.
 
 **Cuando el sistema detiene scripts de larga duración**
 
