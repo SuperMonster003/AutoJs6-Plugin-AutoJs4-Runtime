@@ -136,7 +136,7 @@ Tamaño de página de 16 KB: las bibliotecas nativas de arm64-v8a y x86_64 (Open
 
 #### v1.1.3
 
-_2026/12/03_
+_2026/12/04_
 
 - `Corrección` Cuando la apariencia del plugin no coincidía con la del sistema (por ejemplo, un sistema claro con el plugin siguiendo un AutoJs6 oscuro), un arranque en frío mostraba primero el modo y el idioma del sistema y luego saltaba a los del plugin. Ahora el plugin recuerda el último idioma, modo y color de tema de AutoJs6, así que la primera pantalla de un arranque en frío ya los usa (la pantalla de inicio sigue al sistema)
 
